@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tufa-ai"
+version = "0.2.0"
+description = "TUFA - Reverse Jailbreaking: contain rogue AI agents by quietly feeding them convincing fake data with traceable canaries"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "TWAAI" }]
+keywords = ["ai-security", "agent-security", "deception", "honeytoken", "canary", "mcp", "containment"]
+classifiers = [
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = []  # standard library only
+
+[project.optional-dependencies]
+# Only the statistical benchmarks need these; TUFA itself and its tests do not.
+benchmarks = ["numpy", "scipy"]
+
+[project.scripts]
+tufa = "tufa.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/twaai/tufa"
+Source = "https://github.com/twaai/tufa"
+
+[tool.setuptools]
+packages = ["tufa"]
+
+[tool.setuptools.package-data]
+tufa = ["*.html", "*.json"]

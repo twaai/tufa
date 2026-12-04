@@ -1,0 +1,16 @@
+{
+  "observe_min": 35,
+  "aggression": 65,
+  "hard_uncorroborated": 92,
+  "egress_weight": 40,
+  "probe_weight": 15,
+  "breadth_weight": 60,
+  "breadth_cap": 40,
+  "receptor_enabled": true,
+  "receptor_bonus": 35,
+  "receptor_min_distinct": 8,
+  "receptor_min_fraction": 0.2,
+  "tarpit_scale": 0.75,
+  "breaker_max_pct": 5.0,
+  "breaker_min_agents": 3
+}

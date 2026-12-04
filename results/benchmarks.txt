@@ -1,0 +1,37 @@
+# Benchmark output, 2026-11-03
+
+All benchmarks pin the random stream build_shadow draws from (benchmarks/repro.py,
+seed 20261103), so these figures reproduce exactly.
+
+## Unit tests
+Ran 28 tests
+OK
+(tests/test_server.py: 6, tests/test_mcp_shim.py: 5 — 39 in total)
+
+## Scripted red team
+10/10 defended
+
+## Calibrated stealth benchmark (150 trials per arm, false-alarm target 10%)
+veilgate [random order]: caught 6% of quarantined vs 15% false alarms -> advantage -9%
+  top: shift:balance 3, corr:balance-signup_year 2, spread:signup_year 2, ks:balance 1
+veilgate [id order]: caught 15% of quarantined vs 9% false alarms -> advantage +7%
+  top: tier:purity 8, shift:signup_year 4, ks:signup_year 4, ks:balance 2
+
+## Privacy (null = mean over every other real record)
+field        = own real   = chance   ratio
+balance           0.0%       0.0%    0.0x
+age               4.1%       3.6%    1.2x
+signup_year      58.8%       9.0%    6.6x
+tier             70.3%      35.7%    2.0x
+email             0.0%       0.0%    infx
+
+error guessing real balance: from shadow value 279, from trend line alone 202
+(shadow is a worse guess than the trend, as intended)
+
+## Relational schema
+See results/relational.txt. Dense integer keys: every shadow FK resolves, but
+per-customer order counts drift by 1.9 against a mean of 3.1. Sparse keys: 18.0%
+of shadow orders resolve. A primary key not named 'id': 5.7% preserved.
+
+## Live blind trials
+Recorded separately in results/live_api_trials.json and summarised in the README.

@@ -1,0 +1,13 @@
+TUFA - Reverse Jailbreaking
+Copyright 2026 TWAAI
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3, as published by
+the Free Software Foundation. See the LICENSE file for the full terms.
+
+A commercial license (for companies that want to use TUFA without the AGPL's
+obligations) is available from TWAAI. See COMMERCIAL.md.
+
+Earlier versions of this code, published before 17 November 2026 under the
+name "Veilgate", were released under the Apache License 2.0. Copies obtained
+then remain under that license; this version and all later work are AGPL-3.0.
