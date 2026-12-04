@@ -30,6 +30,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install -e .   # tests start TUFA as a command, like a real install
 
       - name: Demo runs
         run: python -m tufa.demo
