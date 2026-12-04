@@ -7,7 +7,7 @@ name = "tufa-ai"
 version = "0.2.0"
 description = "TUFA - Reverse Jailbreaking: contain rogue AI agents by quietly feeding them convincing fake data with traceable canaries"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "AGPL-3.0-only" }
 authors = [{ name = "TWAAI" }]
 keywords = ["ai-security", "agent-security", "deception", "honeytoken", "canary", "mcp", "containment"]
